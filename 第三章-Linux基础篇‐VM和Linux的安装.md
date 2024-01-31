@@ -129,7 +129,6 @@ gcc -v
 
 <img src="https://tty79-1314711180.cos.ap-nanjing.myqcloud.com/images/图片6.jpg" alt="图片6" style="zoom:67%;" />![图片7](https://tty79-1314711180.cos.ap-nanjing.myqcloud.com/images/图片7.jpg)
 
-------
 
 ### 3.10.3 设置共享文件夹
 
