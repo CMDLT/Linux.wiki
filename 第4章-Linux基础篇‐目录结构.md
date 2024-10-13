@@ -16,11 +16,11 @@
 
 1) /bin	[常用]	(/usr/bin 、 /usr/local/bin)
 
-是 Binary 的缩写, 这个目录存放着最经常使用的命令
+Binary , 这个目录存放着最经常使用的命令
 
 2) /sbin	(/usr/sbin 、 /usr/local/sbin)
 
-s 就是 Super User 的意思，这里存放的是系统管理员使用的系统管理程序。
+s 就是 Super User 的意思，存放的是系统管理员使用的系统管理程序。
 
 3) /home [常用]
 
